@@ -1,0 +1,29 @@
+name: Bug
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This repository is public. Do not include student names, answer papers or school details.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat the bug
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens instead
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
