@@ -2,7 +2,7 @@
 
 ThervuTholan, or TT, means "exam companion". It is an exam practice website for Tamil Nadu State Board students, starting with 10th and 12th in English medium.
 
-> **Status:** planning and early development. There is nothing to run yet.
+> **Status:** planning and early development. Only a starter frontend page runs so far.
 
 ## What it will do
 
@@ -22,7 +22,27 @@ ThervuTholan, or TT, means "exam companion". It is an exam practice website for 
 | Login | Spring Security, JWT |
 | File storage | MinIO locally, S3-compatible storage when deployed |
 
-The code will live in `frontend/` and `backend/`. Setup steps will be added here by the first setup issues.
+The frontend code is in `frontend/`. The backend will live in `backend/`, and its setup steps will be added here.
+
+## Run the frontend
+
+You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 24 LTS, which includes npm.
+
+```bash
+git clone https://github.com/SUTHESH-004/thervutholan.git
+cd thervutholan/frontend
+npm ci
+npm run dev
+```
+
+Open http://localhost:5173. You should see "ThervuTholan". Press `Ctrl + C` to stop.
+
+Run these inside `frontend/` before you open a pull request:
+
+| Command | What it does |
+|---|---|
+| `npm test` | Runs the tests once |
+| `npm run build` | Checks the types and builds the site into `dist/` |
 
 ## How the work is organised
 
